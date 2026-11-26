@@ -1,0 +1,76 @@
+
+media:
+  input: media
+  output: /media
+
+content:
+  - name: site
+    label: VITICYCLE — настройки сайта
+    type: file
+    path: content/site.json
+    format: json
+    fields:
+      - name: heroEyebrow
+        label: Главный надзаголовок
+        type: string
+      - name: heroTitle
+        label: Главный заголовок
+        type: text
+      - name: heroDescription
+        label: Описание на первом экране
+        type: text
+      - name: metric1
+        label: Главный показатель 1
+        type: string
+      - name: metric1Label
+        label: Подпись показателя 1
+        type: string
+      - name: metric2
+        label: Главный показатель 2
+        type: string
+      - name: metric2Label
+        label: Подпись показателя 2
+        type: string
+      - name: metric3
+        label: Главный показатель 3
+        type: string
+      - name: metric3Label
+        label: Подпись показателя 3
+        type: string
+      - name: platformTitle
+        label: Заголовок раздела Platform
+        type: text
+      - name: marketTitle
+        label: Заголовок раздела Market
+        type: text
+      - name: technologyTitle
+        label: Заголовок раздела Technology
+        type: text
+      - name: productsTitle
+        label: Заголовок раздела Products
+        type: text
+      - name: teamTitle
+        label: Заголовок раздела Team
+        type: text
+      - name: contactTitle
+        label: Заголовок контактов
+        type: text
+      - name: contactDescription
+        label: Текст контактов
+        type: text
+      - name: heroImage
+        label: Фоновое изображение главного экрана
+        type: image
+      - name: platformImage
+        label: Изображение раздела Platform
+        type: image
+      - name: ecosystemImage
+        label: Изображение раздела Circular Economy
+        type: image
+      - name: contactImage
+        label: Фоновое изображение раздела контактов
+        type: image
+
+settings:
+  content:
+    merge: true
